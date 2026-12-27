@@ -1,0 +1,20 @@
+{
+  "company": "Seed Fintech (14-person multi-cloud)",
+  "auditType": "type1",
+  "headcount": 14,
+  "cloud": "multi",
+  "tscAvail": true,
+  "tscConf": true,
+  "tscProc": false,
+  "tscPriv": false,
+  "cpaTier": "boutique",
+  "pentestTier": "startup",
+  "engRate": 120,
+  "saasAnnual": 14000,
+  "statuses": {
+    "CC3.1": "ready",
+    "CC5.1": "ready",
+    "CC6.2": "ready",
+    "CC6.7": "in_progress"
+  }
+}

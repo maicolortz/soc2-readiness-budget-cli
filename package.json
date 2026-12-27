@@ -1,0 +1,35 @@
+{
+  "name": "soc2-readiness-budget-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js (ESM) CLI budgeting SaaS SOC 2 Type I/II readiness across 18 Trust Services controls, comparing Pack/DIY vs GRC SaaS Year 1 & Year 2 TCO.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "soc2-readiness-budget-cli": "bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "soc2",
+    "compliance",
+    "grc",
+    "trust-services",
+    "budget",
+    "saas",
+    "tco",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/saas-soc2-readiness-budget/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/soc2-readiness-budget-cli.git"
+  },
+  "dependencies": {}
+}
